@@ -1,0 +1,35 @@
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+
+package javaapplication45;
+
+import java.util.Scanner;
+
+/**
+ *
+ * @author sara khater
+ */
+public class JavaApplication45 {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        Scanner input=new Scanner(System.in);
+        double w;
+        double l;
+        System.out.println("enter rectangle dimentions");
+        w=input.nextDouble();
+        l=input.nextDouble();
+        Rectangle r= new Rectangle(l,w);
+        System.out.println("Length: " + r.getLength());
+        System.out.println("Width: " + r.getWidth());
+        System.out.println("Area: " + r.calculateArea());
+        System.out.println("Is Square? " + r.isSquare());
+        // TODO code application logic here
+    }
+    
+}

@@ -1,0 +1,57 @@
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+
+package javaapplication46;
+
+/**
+ *
+ * @author sara khater
+ */
+public class Employee {
+   
+
+    private String employeeName;
+    private int employeeID;
+    private double salary;
+
+  
+    public Employee() {
+        employeeName = "Unknown";
+        employeeID = 0;
+        salary = 0;
+    }
+
+
+    public Employee(String name, int id, double s) {
+        employeeName = name;
+        employeeID = id;
+        salary = s;
+    }
+
+
+    public void increaseSalary(double percentage) {
+        salary = salary + (salary * percentage / 100);
+    }
+
+
+    public boolean isHighSalary() {
+        return salary > 10000;
+    }
+
+
+    public String getEmployeeName() {
+        return employeeName;
+    }
+
+    public int getEmployeeID() {
+        return employeeID;
+    }
+
+    public double getSalary() {
+        return salary;
+    }
+}
+
