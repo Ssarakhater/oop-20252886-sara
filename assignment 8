@@ -1,0 +1,42 @@
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+
+package javaapplication48;
+
+import java.util.Scanner;
+
+/**
+ *
+ * @author sara khater
+ */
+public class JavaApplication48 {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        Scanner input=new Scanner(System.in);
+        Lecturer L1 =new Lecturer(2020,"ahmed",5000,"CS",3);
+        AdministrativeEmployee a1=new AdministrativeEmployee(3030,"ali",8000,"HR",100);
+        System.out.println("lecuterer information");
+        L1.displayInfo();
+        System.out.println("Administrative Employee Information");
+        a1.displayInfo();
+        System.out.println("Administrative Salary: " + a1.calculateSalary());
+        System.out.println("lecturer Salary: " + L1.calculateSalary());
+        System.out.println(a1.calculateSalary(500)); 
+        System.out.println(a1);
+        System.out.println(L1);
+         employeee e1 = new Lecturer(103, "Omar", 6000, "Mathematics", 2);
+         e1.calculateSalary();
+        
+
+        
+        
+        // TODO code application logic here
+    }
+    
+}
